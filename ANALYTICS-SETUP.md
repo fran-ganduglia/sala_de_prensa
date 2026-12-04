@@ -1,7 +1,7 @@
 # Clics en publicidades de auspiciantes
 
 La web envía el evento `sponsor_click` a GA4 (`G-ZSX50KY090`) cuando alguien
-abre un enlace marcado de Naturaleza Viva, Agencia Salvador, La Fontecita u OPJ.
+abre un enlace marcado de Naturaleza Viva, La Fontecita u OPJ.
 Incluye clics en las imágenes, botones del sitio e Instagram, y clics con el
 botón central. No modifica la navegación ni mide clics de AdSense.
 

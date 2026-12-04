@@ -94,15 +94,13 @@ a { color:inherit; text-decoration:none; } button { font:inherit; cursor:pointer
   .mobile-opj-ad .sponsor-ad{margin-top:0}
 }
 
-/* Publicidades de portada: imágenes y controles con altura estable. */
+/* Anuncio fijo de portada, compartido entre escritorio y móvil. */
 .lead-story{display:flex;flex-direction:column}
 .lead-story>.story-image{flex-shrink:0}
 .advert-desktop{margin-top:auto;padding-top:28px}
 .advert-panel{background:var(--soft);border:1px solid var(--line);color:var(--ink);padding:12px}
 .advert-label{color:var(--muted);display:block;font-size:9px;font-weight:700;letter-spacing:.16em;margin:0 2px 10px}
 .advert-window{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
-.advert-slides{display:flex;transition:transform .55s cubic-bezier(.22,.68,.25,1);will-change:transform;touch-action:pan-y}
-.advert-slide{flex:0 0 100%;min-width:0}
 .advert-creative{aspect-ratio:1.62;background:#092b50;overflow:hidden}
 .advert-creative a{display:flex;align-items:center;height:100%;width:100%}
 .advert-creative img{display:block;width:100%;height:100%;object-fit:contain}
@@ -115,24 +113,14 @@ a { color:inherit; text-decoration:none; } button { font:inherit; cursor:pointer
 .advert-links a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 10px;border:1px solid #aaa8a1;color:var(--ink);font-size:11px;font-weight:700;transition:background .2s,border-color .2s}
 .advert-links a:hover{background:var(--paper);border-color:var(--ink)}
 .advert-links a>span{font-size:15px;line-height:1}
-.advert-arrows{position:absolute;top:0;left:0;width:100%;aspect-ratio:1.62;display:flex;align-items:center;justify-content:space-between;padding:10px;pointer-events:none}
-.advert-arrows button{display:grid;place-items:center;width:38px;height:38px;padding:8px;border:0;background:transparent;color:#fff;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
-.advert-arrows button:hover{transform:scale(1.12)}
-.advert-arrows button:focus-visible{opacity:1;pointer-events:auto}
-@media(hover:hover) and (pointer:fine){.advert-window:hover .advert-arrows button{opacity:1;pointer-events:auto}}
-.advert-arrows svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #000) drop-shadow(0 0 1px #000)}
-.advert-carousel [hidden]{display:none}
-.advert-carousel :focus-visible{outline:2px solid var(--red);outline-offset:-3px}
+.home-ad :focus-visible{outline:2px solid var(--red);outline-offset:-3px}
 @media(min-width:681px) and (max-width:850px),(max-width:420px){
   .advert-footer{align-items:flex-start;flex-direction:column;gap:10px;min-height:118px;padding:12px}
   .advert-identity{gap:3px}
   .advert-links{width:100%}
   .advert-links a{flex:1}
-  .advert-arrows button{width:34px;height:34px;padding:6px}
-  .advert-arrows{padding:8px}
 }
 .advert-mobile{display:none}
-@media(prefers-reduced-motion:reduce){.advert-slides,.advert-arrows button{transition:none}}
 @media(max-width:680px){
   .advert-desktop{display:none}
   .latest-panel>.sponsor-ad{display:none}

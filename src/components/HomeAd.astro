@@ -1,0 +1,14 @@
+---
+import NaturalezaVivaAd from './NaturalezaVivaAd.astro';
+interface Props { className?: string; }
+const { className = '' } = Astro.props;
+---
+
+<aside class={`home-ad ${className}`} data-sponsor-placement={className.includes('advert-desktop') ? 'portada anuncio escritorio' : 'portada anuncio movil'} aria-label="Publicidad de Naturaleza Viva">
+  <div class="advert-panel">
+    <span class="advert-label">PUBLICIDAD</span>
+    <div class="advert-window">
+      <NaturalezaVivaAd />
+    </div>
+  </div>
+</aside>
