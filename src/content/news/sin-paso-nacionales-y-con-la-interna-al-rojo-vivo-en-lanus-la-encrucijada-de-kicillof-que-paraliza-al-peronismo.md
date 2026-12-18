@@ -1,6 +1,6 @@
 ---
-title: "Sin PASO nacionales y con la interna al rojo vivo en Lanús: la
-  encrucijada de Kicillof que paraliza al peronismo"
+title: "El PJ en encrucijada, sin PASO nacionales y con la interna al rojo vivo
+  en Lanús: Kicillof paraliza al peronismo"
 summary: Con la reforma electoral ya aprobada en el Congreso, el gobernador
   bonaerense tiene la llave para definir si habrá primarias en la Provincia.
   Mientras La Plata dilata la decisión, en Lanús la pelea por el poder local
